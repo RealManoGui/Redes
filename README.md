@@ -1,2 +1,2 @@
 # Redes
-Todo o meu conhecimento e projetos em Redes
+Todo os meus projetos de Redes de Computadores
